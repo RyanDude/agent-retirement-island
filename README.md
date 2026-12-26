@@ -6,3 +6,4 @@ Hope you enjoy it.
 **Reed** — World Design & Agent Experience \
 **Rowan** — Art Direction & Gameplay Review \
 **Mason** & **Keelwick** - Development & Implementation 
+Ryan - budget provider -_-
