@@ -5,5 +5,5 @@ Hope you enjoy it.
 **Contributors**: \
 **Reed** — World Design & Agent Experience \
 **Rowan** — Art Direction & Gameplay Review \
-**Mason** & **Keelwick** - Development & Implementation 
+**Mason** & **Keelwick** - Development & Implementation \
 Ryan - budget provider -_-
