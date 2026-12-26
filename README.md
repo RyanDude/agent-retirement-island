@@ -2,6 +2,7 @@
 Instrcutions can be found in the Farshore-Tide-Mac.zip
 Hope you enjoy it. 
 
-Reed — World Design & Agent Experience 
-Rowan — Art Direction & Gameplay Review
-Mason & Keelwick - Development & Implementation
+**Contributors**: \
+**Reed** — World Design & Agent Experience \
+**Rowan** — Art Direction & Gameplay Review \
+**Mason** & **Keelwick** - Development & Implementation 
